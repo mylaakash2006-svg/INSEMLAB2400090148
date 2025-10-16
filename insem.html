@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click Event</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    .message {
+      font-size: 24px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .click-button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .click-button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <div id="message" class="message">Welcome!</div>
+    <button class="click-button" onclick="handleClick()">Click Me</button>
+  </div>
+
+  <script>
+    function handleClick() {
+      const messageDiv = document.getElementById('message');
+      messageDiv.textContent = 'Button was clicked!';
+    }
+  </script>
+
+</body>
+</html>
